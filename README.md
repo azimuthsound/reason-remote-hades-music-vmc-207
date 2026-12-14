@@ -6,6 +6,8 @@ The codec, map and SysEx preset are my own work, written 2017–2018.
 
 The codec also includes code for using the VMC-207 together with a **Doepfer Drehbank** knob controller on the same surface (see below). If you don't have a Drehbank, you may want to remove that code.
 
+The Drehbank on its own has its own archived codec, [reason-remote-doepfer-drehbank](https://github.com/azimuthsound/reason-remote-doepfer-drehbank). This repo's codec combines the two devices into one surface, so the VMC-207 faders and the Drehbank knob grid work together on the selected mixer channel.
+
 ## Controls
 
 **VMC-207**

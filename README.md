@@ -6,6 +6,8 @@ The codec, map and SysEx preset are my own work, written 2017–2018.
 
 The codec also includes code for using the VMC-207 together with a **Doepfer Drehbank** knob controller on the same surface (see below). If you don't have a Drehbank, you may want to remove that code.
 
+To use the Drehbank on its own, see its separate codec: [reason-remote-doepfer-drehbank](https://github.com/azimuthsound/reason-remote-doepfer-drehbank). This repo's codec combines the two devices into one surface, so the VMC-207 faders and the Drehbank knob grid work together on the selected mixer channel.
+
 ## Controls
 
 **VMC-207**
@@ -60,6 +62,10 @@ Without the Drehbank, Select 1–16 still choose a channel, but only Arrow Up/Do
 3. Restart Reason, then add the surface manually in Preferences → Control Surfaces (Manufacturer: Hades, Model: VMC-207).
 
 On macOS the Remote folder is `~/Library/Application Support/Propellerhead Software/Remote/`; on Windows it's `%APPDATA%\Propellerhead Software\Remote\`.
+
+## Discussion
+
+ReasonTalk thread: https://forum.reasontalk.com/viewtopic.php?t=7533504
 
 ## Licence
 

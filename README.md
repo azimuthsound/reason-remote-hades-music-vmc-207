@@ -61,6 +61,10 @@ Without the Drehbank, Select 1–16 still choose a channel, but only Arrow Up/Do
 
 On macOS the Remote folder is `~/Library/Application Support/Propellerhead Software/Remote/`; on Windows it's `%APPDATA%\Propellerhead Software\Remote\`.
 
+## Discussion
+
+ReasonTalk thread: https://forum.reasontalk.com/viewtopic.php?t=7533504
+
 ## Licence
 
 MIT — see `LICENSE`. This covers the codec, map and SysEx preset. The manuals in `Manuals/` belong to Hades Music and aren't covered by this licence.
